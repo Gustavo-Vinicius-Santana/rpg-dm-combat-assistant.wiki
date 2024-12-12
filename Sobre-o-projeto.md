@@ -24,7 +24,7 @@ O projeto é desenvolvido utilizando as seguintes tecnologias:
 
 - **Linguagens**: Dart  
 - **Frameworks e Bibliotecas**: Flutter 
-- **Banco de Dados**: Sqlit 
+- **Banco de Dados**: SQLite 
 - **Ferramentas de Suporte**: Git
 
 ---
