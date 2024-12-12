@@ -8,8 +8,8 @@ Use os links abaixo para acessar as seções principais do projeto:
 
 ## 📜 Sumário
 
-- [Sobre o Projeto](sobre-o-projeto.md)
-- [Padrões de Commit](padroes-de-commit.md)
+- [Sobre o Projeto](https://github.com/Gustavo-Vinicius-Santana/rpg-dm-combat-assistant/wiki/Padr%C3%B5es-de-commit)
+- [Padrões de Commit](https://github.com/Gustavo-Vinicius-Santana/rpg-dm-combat-assistant/wiki/Sobre-o-projeto)
 
 ---
 
