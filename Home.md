@@ -1,1 +1,24 @@
-Welcome to the rpg-dm-combat-assistant wiki!
+# RPG DM Combat Assistant
+
+Bem-vindo ao **RPG DM Combat Assistant**! Este projeto tem como objetivo fornecer ferramentas para ajudar mestres de RPG a gerenciar o combate de forma mais eficiente, organizando informações dos inimigos, jogadores, e eventos do combate de maneira interativa e simples.
+
+Use os links abaixo para acessar as seções principais do projeto:
+
+---
+
+## 📜 Sumário
+
+- [Sobre o Projeto](sobre-o-projeto.md)
+- [Padrões de Commit](padroes-de-commit.md)
+
+---
+
+## 🚀 Funcionalidades
+
+- Organize os combates com facilidade.
+- Registre dados dos jogadores e inimigos.
+- Controle o andamento das batalhas em tempo real.
+
+---
+
+**Explore o projeto e ajude a melhorar a experiência dos mestres de RPG!**
