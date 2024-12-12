@@ -1,4 +1,4 @@
-# Padrões de Commit
+# Sobre o padrão de Commit
 
 Este documento descreve as convenções de commit a serem seguidas para garantir um histórico de commits limpo, organizado e fácil de entender. A adoção desses padrões facilitará a comunicação e colaboração no projeto.
 
