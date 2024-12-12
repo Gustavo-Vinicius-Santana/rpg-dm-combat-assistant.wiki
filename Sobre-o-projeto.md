@@ -1,4 +1,4 @@
-# Bem-vindo à Wiki do Projeto RPG combat assistant🌟
+# RPG combat assistant
 
 Este espaço foi criado para documentar o projeto e mostrar alguns padrões a serem seguidos visando a organização do mesmo. 
 
