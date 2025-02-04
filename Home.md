@@ -12,6 +12,7 @@ Use os links abaixo para acessar as seções principais do projeto:
 - [Padrões de branch](https://github.com/Gustavo-Vinicius-Santana/rpg-dm-combat-assistant/wiki/Padr%C3%B5es-de-nome-de-branch)
 - [Padrões de Commit](https://github.com/Gustavo-Vinicius-Santana/rpg-dm-combat-assistant/wiki/Padr%C3%B5es-de-commit)
 - [Padrões de pull request](https://github.com/Gustavo-Vinicius-Santana/rpg-dm-combat-assistant/wiki/Padr%C3%B5es-de-mensagem-de--pull-request)
+- [Histórico de versões](https://github.com/Gustavo-Vinicius-Santana/rpg-dm-combat-assistant/wiki/Hist%C3%B3rico-de-Vers%C3%B5es)
 
 ---
 
