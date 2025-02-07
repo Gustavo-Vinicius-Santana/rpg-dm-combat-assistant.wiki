@@ -24,7 +24,7 @@ Oriente o revisor sobre como testar as alterações. Inclua passos claros e dire
 Inclua observações ou dependências relevantes para o pull request.
 
 ## Estrutura pronta para uso:
-
+```
 # [escreva o titulo seguindo o padão: `[tipo] titulo`]
 ## Descrição
 [descreva brevemente oque foi feito nesse pull request]
@@ -37,4 +37,4 @@ Inclua observações ou dependências relevantes para o pull request.
 
 ## Considerações
 [escreva as considerações, caso haja]
-
+```
